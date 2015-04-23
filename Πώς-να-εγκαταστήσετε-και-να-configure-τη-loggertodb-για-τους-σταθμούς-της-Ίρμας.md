@@ -1,6 +1,6 @@
 ## Εγκατάσταση
 
-Στον υπολογιστή στον οποίο βρίσκονται τα δεδομένα του σταθμού (ή των σταθμών) κατεβάστε και τρέξτε το pthelma-0.10.0-setup.exe από το https://github.com/openmeteo/pthelma/releases/tag/0.10.0.
+Στον υπολογιστή στον οποίο βρίσκονται τα δεδομένα του σταθμού (ή των σταθμών) κατεβάστε και τρέξτε το pthelma-0.10.6-setup.exe από το https://github.com/openmeteo/pthelma/releases/tag/0.10.6.
 
 ## Configuration
 
