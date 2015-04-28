@@ -45,67 +45,68 @@ anthony@itia.ntua.gr
 
 ### Adcon
 
-Σε όλους τους σταθμούς Άντκον θα πρέπει να αλλάξετε την παράμετρο `filename` στα παρακάτω μπλοκ ώστε να δείχνει το αρχείο στο οποίο βρίσκονται τα δεδομένα του σταθμού, π.χ. `C:\Adcon\my_great_station.txt`.
+Ορίστε ολόκληρο το αρχείο για τους Adcon, ως έχει στις 28 Απριλίου 2015 (αν έχουν γίνει αλλαγές μπορεί να είναι ανενημέρωτο).
 
-Άγιος Σπυρίδων:
+    [General]
+    loglevel = INFO
+    logfile = /var/log/pthelma/loggertodb-adcon.log
+    base_url = http://openmeteo.org/
+    user = CHANGEME
+    password = CHANGEME
 
-    [AGIOS SPIRIDONOS]
-    filename = CHANGEME
+    [AGIOS SPIRIDON]
+    filename = /var/cache/pthelma/agios_spyridon.data
     datafile_format = simple
     delimiter = ,
     date_format = %d/%m/%Y %H:%M:%S
     timezone = Europe/Athens
-    datafile_fields = 9505,9506,9507,9508,9509,9510,9511,0,9512,9513,9514,9515,9516
-
-Βίγλα:
+    nullstr = *
+    datafile_fields = 9505,9506,9507,0,9512,9509,9511,9510,9508,9513,9514,9515,9516
 
     [VIGLA]
-    filename = CHANGEME
+    filename = /var/cache/pthelma/vigla.data
     datafile_format = simple
     delimiter = ,
     date_format = %d/%m/%Y %H:%M:%S
     timezone = Europe/Athens
-    datafile_fields = 9493,9494,9495,9496,9497,9498,9499,0,9500,9501,9502,9503,9504
-
-Κάμποι:
+    nullstr = *
+    datafile_fields = 9493,9494,9495,9496,0,9499,9498,9497,9500,9501,9503,9504,9502
 
     [KAMBI]
-    filename = CHANGEME
+    filename = /var/cache/pthelma/kambi.data
     datafile_format = simple
     delimiter = ,
     date_format = %d/%m/%Y %H:%M:%S
     timezone = Europe/Athens
+    nullstr = *
     datafile_fields = 9529,9530,9531,9532,9533,9535,9534,0,9536,9537,9538,9539,9540
 
-Κομμένο:
-
     [KOMMENO]
-    filename = CHANGEME
+    filename = /var/cache/pthelma/kommeno.data
     datafile_format = simple
     delimiter = ,
     date_format = %d/%m/%Y %H:%M:%S
     timezone = Europe/Athens
-    datafile_fields = 9517,9518,9519,9520,9521,9522,9523,0,9524,9525,9526,9527,9528
-
-Κομπότι:
+    nullstr = *
+    datafile_fields = 9517,9518,9519,9521,0,9522,9520,9524,9525,9528,9527,9526,9523
 
     [KOMPOTI]
-    filename = CHANGEME
+    filename = /var/cache/pthelma/kompoti.data
     datafile_format = simple
     delimiter = ,
     date_format = %d/%m/%Y %H:%M:%S
     timezone = Europe/Athens
-    datafile_fields = 9481,9482,9483,9484,9485,9486,9487,0,9488,9489,9490,9491,9492
-
-ΤΕΙ Κωστακιών:
+    nullstr = *
+    datafile_fields = 9481,9482,9483,9485,9486,9484,9487,0,9488,9489,9490,9491,9492
 
     [TEI EPIROU]
-    filename = CHANGEME
+    filename = /var/cache/pthelma/tei_artas.data
     datafile_format = simple
     delimiter = ,
     date_format = %d/%m/%Y %H:%M:%S
     timezone = Europe/Athens
-    datafile_fields = 9469,9470,9471,9475,9472,9473,9480,0,9474,9476,9477,9478,9479
+    nullstr = *
+    datafile_fields = 9469,9470,9471,0,9480,9473,9472,0,0,0,9475,9474,9476,9477,9478,9479
 
 ### Davis
 
