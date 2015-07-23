@@ -11,7 +11,7 @@
     [General]
     loglevel = INFO
     logfile = C:\CHANGEΜΕ\loggertodb.log
-    base_url = https://openmeteo.org/
+    base_url = http://openmeteo.org/
     user = CHANGEME
     password = CHANGEME
 
